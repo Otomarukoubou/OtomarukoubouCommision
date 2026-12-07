@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>◎ｵﾄﾏﾙ◎工房 | デジタルグッズ制作 依頼受付</title>
+<meta name="description" content="Vtuberやライバーさんのためのデジタルグッズ(サムネイル・アイコンリング・ヘッダーなど)の制作依頼を受け付けています。">
+<link rel="icon" href="images/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&amp;display=swap">
+<style>
+
+body{margin:0}
+.pc{background:#fff;border:3px solid #FF6B8B;border-radius:22px;box-shadow:6px 6px 0 #FFC2D1;transition:transform .2s}
+.pc:hover{transform:translate(-2px,-3px)}
+.pill{display:inline-block;margin:0;background:#D6355B;color:#fff;padding:4px 24px 6px;border-radius:999px;font-size:28px;font-weight:700;transform:rotate(-1.5deg);box-shadow:4px 4px 0 #FFC93C}
+.mark{background:linear-gradient(transparent 60%,#FFE17A 60%)}
+.only-tap{display:none}
+@media (hover:none) and (pointer:coarse){.only-click{display:none}.only-tap{display:inline}}
+@keyframes logo-pop{0%{opacity:0;transform:scale(.6) rotate(-6deg)}60%{opacity:1;transform:scale(1.06) rotate(2deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes logo-float{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-14px) rotate(1.5deg)}}
+@keyframes mini-bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes twinkle{0%,100%{transform:scale(.7) rotate(0);opacity:.7}50%{transform:scale(1.15) rotate(20deg);opacity:1}}
+.logo-wrap{animation:logo-pop .9s ease-out both}
+.logo-main{animation:logo-float 4.5s ease-in-out .9s infinite}
+.logo-mini{animation:mini-bounce 2.4s ease-in-out infinite}
+.tw{animation:twinkle 2.6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.logo-wrap,.logo-main,.logo-mini,.tw,.pc{animation:none;transition:none}}
+
+.ld-ttl{display:flex;align-items:center;gap:2px;font-size:46px;font-weight:700;color:#D6355B;text-shadow:3px 3px 0 #FFC93C}
+.ld-ch{display:inline-block;animation:ld-hop 1s ease-in-out infinite}
+.ld-ch:nth-child(2){animation-delay:.1s}.ld-ch:nth-child(3){animation-delay:.2s}.ld-ch:nth-child(4){animation-delay:.3s}.ld-ch:nth-child(5){animation-delay:.4s}.ld-ch:nth-child(6){animation-delay:.5s}.ld-ch:nth-child(7){animation-delay:.6s}.ld-ch:nth-child(8){animation-delay:.7s}.ld-ch:nth-child(9){animation-delay:.8s}.ld-ch:nth-child(10){animation-delay:.9s}
+@keyframes ld-hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes ld-stripe{to{background-position:40px 0}}
+.ld-bar{width:420px;max-width:76vw;height:34px;border:4px solid #3A1F2B;border-radius:999px;background:#fff;overflow:hidden;box-shadow:6px 6px 0 #FFC2D1}
+.ld-fill{height:100%;border-radius:999px;background-color:#FF6B8B;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.45) 0 14px,transparent 14px 28px);background-size:40px 40px;animation:ld-stripe .8s linear infinite;transition:width .3s ease}
+@media (prefers-reduced-motion: reduce){.ld-ch,.ld-fill{animation:none}}
+
+</style>
+<noscript><style>#loader{display:none !important}</style></noscript>
+</head>
+<body>
+<div id="loader" style="position:fixed;top:0;left:0;right:0;bottom:0;z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity .5s ease;background-color:#FFF0F3;background-image:linear-gradient(45deg,#FFE0E8 25%,transparent 25%,transparent 75%,#FFE0E8 75%),linear-gradient(45deg,#FFE0E8 25%,transparent 25%,transparent 75%,#FFE0E8 75%);background-size:56px 56px;background-position:0 0,28px 28px;font-family:'Zen Maru Gothic',sans-serif">
+<div style="display:flex;flex-direction:column;align-items:center;gap:22px">
+<div class="ld-ttl"><svg class="tw" viewBox="0 0 40 40" aria-hidden="true" style="width:30px;height:30px"><path d="M20 1 L25 15 L39 20 L25 25 L20 39 L15 25 L1 20 L15 15 Z" fill="#FFC93C" stroke="#7A2E3E" stroke-width="2" stroke-linejoin="round"></path></svg><span class="ld-ch">L</span><span class="ld-ch">o</span><span class="ld-ch">a</span><span class="ld-ch">d</span><span class="ld-ch">i</span><span class="ld-ch">n</span><span class="ld-ch">g</span><span class="ld-ch">.</span><span class="ld-ch">.</span><span class="ld-ch">.</span><svg class="tw" viewBox="0 0 40 40" aria-hidden="true" style="width:30px;height:30px"><path d="M20 1 L25 15 L39 20 L25 25 L20 39 L15 25 L1 20 L15 15 Z" fill="#FFC93C" stroke="#7A2E3E" stroke-width="2" stroke-linejoin="round"></path></svg></div>
+<div class="ld-bar"><div id="ld-fill" class="ld-fill" style="width:0%"></div></div>
+<div id="ld-pct" style="font-size:20px;font-weight:700;color:#3A1F2B">0%</div>
+</div>
+</div>
+<div style="font-family:'Zen Maru Gothic',sans-serif;color:#3A1F2B;line-height:1.8;position:relative;min-height:100vh;background-color:#FFF0F3;background-image:linear-gradient(45deg,#FFE0E8 25%,transparent 25%,transparent 75%,#FFE0E8 75%),linear-gradient(45deg,#FFE0E8 25%,transparent 25%,transparent 75%,#FFE0E8 75%);background-size:56px 56px;background-position:0 0,28px 28px">
+
+
+
+<div style="height:14px;background:repeating-linear-gradient(90deg,#FF6B8B 0 60px,#fff 60px 120px)"></div>
+<header style="background:#fff;border-bottom:3px solid #FF6B8B">
+<div style="max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+<div style="display:flex;align-items:center;gap:12px">
+<img class="logo-mini" src="images/logo.png" alt="◎ｵﾄﾏﾙ◎工房" style="height:48px;width:auto">
+<div style="font-size:19px;font-weight:700">◎ｵﾄﾏﾙ◎工房</div>
+</div>
+<div style="font-size:14px;font-weight:700;color:#D6355B">コミッション受付中</div>
+</div>
+</header>
+
+<section style="position:relative;overflow:hidden">
+<svg class="tw" viewBox="0 0 40 40" aria-hidden="true" style="position:absolute;width:34px;height:34px;left:6%;top:48px"><path d="M20 1 L25 15 L39 20 L25 25 L20 39 L15 25 L1 20 L15 15 Z" fill="#FFC93C" stroke="#7A2E3E" stroke-width="2" stroke-linejoin="round"/></svg>
+<svg class="tw" viewBox="0 0 40 40" aria-hidden="true" style="position:absolute;width:24px;height:24px;right:8%;top:30px"><path d="M20 1 L25 15 L39 20 L25 25 L20 39 L15 25 L1 20 L15 15 Z" fill="#FFC93C" stroke="#7A2E3E" stroke-width="2" stroke-linejoin="round"/></svg>
+<svg class="tw" viewBox="0 0 40 40" aria-hidden="true" style="position:absolute;width:28px;height:28px;left:46%;bottom:36px"><path d="M20 1 L25 15 L39 20 L25 25 L20 39 L15 25 L1 20 L15 15 Z" fill="#FFC93C" stroke="#7A2E3E" stroke-width="2" stroke-linejoin="round"/></svg>
+<div style="max-width:1080px;margin:0 auto;padding:56px 24px 72px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px">
+<div style="flex:1 1 420px">
+<div style="display:inline-block;background:#FFC93C;color:#3A1F2B;font-size:14px;font-weight:700;padding:2px 16px;border-radius:999px;border:2px solid #3A1F2B">Vtuberデジタルグッズ制作屋さん</div>
+<h1 style="margin:16px 0 24px;font-size:42px;line-height:1.45;font-weight:700">立ち絵に合わせた<br><span class="mark">こだわりデザイン</span>で、<br>あなたの活動をお手伝い！</h1>
+<p style="margin:0;max-width:520px;font-size:17px;color:#4A2F3A">サムネ・ヘッダー・アイコンリングなど、配信や活動に使うデジタルグッズを制作しています。まずはお気軽にご相談ください。</p>
+<div style="margin-top:28px"><a href="portfolio.html" style="display:inline-block;background:#FFC93C;color:#3A1F2B;border:3px solid #3A1F2B;border-radius:999px;padding:10px 32px 12px;font-size:18px;font-weight:700;text-decoration:none;box-shadow:4px 4px 0 #D6355B"><span class="only-click">ポートフォリオはここをクリック！</span><span class="only-tap">ポートフォリオはここをタップ！</span></a></div>
+</div>
+<div class="logo-wrap" style="flex:1 1 380px;display:flex;justify-content:center">
+<img class="logo-main" src="images/logo.png" alt="◎ｵﾄﾏﾙ◎工房のロゴ" style="width:100%;max-width:520px;height:auto">
+</div>
+</div>
+</section>
+
+<section style="max-width:1080px;margin:0 auto;padding:40px 24px 0">
+<h2 class="pill">制作メニューと作例</h2>
+<p style="margin:20px 0 28px;color:#5A3A47">各画像の見出しが、制作できるものと料金です。</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:28px">
+<div class="pc" style="padding:14px"><img src="images/s1.jpg" alt="サムネイル(1000円)とアイコンリング(1500円)の作例" style="width:100%;height:auto;display:block;border-radius:10px"></div><div class="pc" style="padding:14px"><img src="images/s2.jpg" alt="Xヘッダー(2500円)の作例" style="width:100%;height:auto;display:block;border-radius:10px"></div><div class="pc" style="padding:14px"><img src="images/s3.jpg" alt="ネットプリント画像制作(2500円)の作例" style="width:100%;height:auto;display:block;border-radius:10px"></div><div class="pc" style="padding:14px"><img src="images/s4.jpg" alt="立ち絵公開画像制作(3500円)の作例" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+</div>
+<p style="margin:20px 0 0;color:#5A3A47">サンプルにないデジタル品も、お気軽にご相談ください。</p>
+</section>
+
+<section style="max-width:1080px;margin:0 auto;padding:80px 24px 0">
+<h2 class="pill">料金表</h2>
+<div class="pc" style="margin-top:28px;overflow:hidden">
+<div style="padding:14px 28px;background:#FFE0E8;font-weight:700;font-size:14px;display:flex;justify-content:space-between"><div>制作メニュー</div><div>料金</div></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:16px 28px;border-top:2px dashed #FFB3C6"><div style="font-weight:500">IRIAM・YouTubeサムネイル</div><div style="font-weight:700;color:#D6355B">1,000円</div></div><div style="display:flex;justify-content:space-between;gap:16px;padding:16px 28px;border-top:2px dashed #FFB3C6"><div style="font-weight:500">アイコンリング</div><div style="font-weight:700;color:#D6355B">1,500円</div></div><div style="display:flex;justify-content:space-between;gap:16px;padding:16px 28px;border-top:2px dashed #FFB3C6"><div style="font-weight:500">IRIAM・Xヘッダー</div><div style="font-weight:700;color:#D6355B">2,500円</div></div><div style="display:flex;justify-content:space-between;gap:16px;padding:16px 28px;border-top:2px dashed #FFB3C6"><div style="font-weight:500">ネットプリント画像制作</div><div style="font-weight:700;color:#D6355B">2,500円</div></div><div style="display:flex;justify-content:space-between;gap:16px;padding:16px 28px;border-top:2px dashed #FFB3C6"><div style="font-weight:500">立ち絵公開画像制作</div><div style="font-weight:700;color:#D6355B">3,500円</div></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:16px 28px;border-top:2px dashed #FFB3C6"><div style="font-weight:500">その他デジタル品制作<div style="font-size:12px;font-weight:400;color:#5A3A47">iPad壁紙、Simejiキーボードなど</div></div><div style="font-weight:700;color:#D6355B">一律3,000円</div></div>
+<div style="padding:12px 28px;background:#FFE0E8;font-weight:700;font-size:14px;text-align:center;border-top:2px dashed #FFB3C6">オプション</div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:16px 28px;border-top:2px dashed #FFB3C6"><div style="font-weight:500">特急納品(1週間以内)</div><div style="font-weight:700;color:#D6355B">+1,500円</div></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:16px 28px;border-top:2px dashed #FFB3C6"><div style="font-weight:500">超特急納品(3日以内)</div><div style="font-weight:700;color:#D6355B">+3,000円</div></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:16px 28px;border-top:2px dashed #FFB3C6"><div style="font-weight:500">即日納品</div><div style="font-weight:700;color:#D6355B">+5,000円</div></div>
+</div>
+<div class="pc" style="margin-top:24px;padding:22px 28px;background:#FFF8D6">
+<div style="font-weight:700;color:#D6355B;margin-bottom:4px">納期について</div>
+<div style="font-size:15px">ご指定がなければ、最大3週間以内に納品します。ご希望の納期がある場合はその納期に合わせます。特急納品(1週間以内)・超特急納品(3日以内)・即日納品は、料金表のオプションで承ります。</div>
+</div>
+</section>
+
+<section style="max-width:1080px;margin:0 auto;padding:80px 24px 0">
+<h2 class="pill">ご依頼の流れ</h2>
+<div style="margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px">
+<div class="pc" style="padding:26px"><div style="font-size:30px;font-weight:700;color:#D6355B">01</div><h3 style="margin:2px 0 8px;font-size:18px">ご相談</h3><div style="font-size:15px;color:#4A2F3A">下のテンプレートを使って、作りたいものをお知らせください。</div></div><div class="pc" style="padding:26px"><div style="font-size:30px;font-weight:700;color:#D6355B">02</div><h3 style="margin:2px 0 8px;font-size:18px">お支払い・素材のご提出</h3><div style="font-size:15px;color:#4A2F3A">先払いです。立ち絵やロゴなど、制作に必要な素材もお送りください。</div></div><div class="pc" style="padding:26px"><div style="font-size:30px;font-weight:700;color:#D6355B">03</div><h3 style="margin:2px 0 8px;font-size:18px">制作</h3><div style="font-size:15px;color:#4A2F3A">入金と素材がそろい、制作開始のご連絡をした時点が「着手」です。納期は着手日から数えます。</div></div><div class="pc" style="padding:26px"><div style="font-size:30px;font-weight:700;color:#D6355B">04</div><h3 style="margin:2px 0 8px;font-size:18px">納品</h3><div style="font-size:15px;color:#4A2F3A">データをお渡しして完了です。</div></div>
+</div>
+</section>
+
+<section style="max-width:1080px;margin:0 auto;padding:80px 24px 0">
+<h2 class="pill">キャンセルポリシー</h2>
+<p style="margin:20px 0 28px;color:#5A3A47">ご依頼の前に、必ずお読みください。</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:22px">
+<div class="pc" style="padding:22px 26px"><h3 style="margin:0 0 6px;font-size:18px;color:#D6355B">着手の定義</h3><div style="font-size:15px;color:#4A2F3A">ご入金の確認と、制作に必要な素材(立ち絵・ロゴなど)の受け取りがどちらも済み、制作開始のご連絡をした時点を「着手」とします。納期は着手日から数えます。</div></div><div class="pc" style="padding:22px 26px"><h3 style="margin:0 0 6px;font-size:18px;color:#D6355B">キャンセル・返金</h3><div style="font-size:15px;color:#4A2F3A">お支払い前:キャンセル無料<br>お支払い後〜着手前:全額返金(振込手数料はご負担ください)<br>着手後:返金不可(完成作品の共有後・納品後も同様です)<br>返金はキャンセル確定から7日以内に行います。</div></div><div class="pc" style="padding:22px 26px"><h3 style="margin:0 0 6px;font-size:18px;color:#D6355B">修正について</h3><div style="font-size:15px;color:#4A2F3A">3回目の修正から、1,000円を追加でいただきます。</div></div><div class="pc" style="padding:22px 26px"><h3 style="margin:0 0 6px;font-size:18px;color:#D6355B">特急・超特急・即日納品</h3><div style="font-size:15px;color:#4A2F3A">ご入金の確認後に納期を確定します。スケジュールを確保するため、着手後は返金不可です。</div></div><div class="pc" style="padding:22px 26px"><h3 style="margin:0 0 6px;font-size:18px;color:#D6355B">制作者の都合の場合</h3><div style="font-size:15px;color:#4A2F3A">体調不良などで制作者が納品できない場合は、全額返金または納期延長をお選びいただけます。</div></div><div class="pc" style="padding:22px 26px"><h3 style="margin:0 0 6px;font-size:18px;color:#D6355B">ご依頼内容の変更</h3><div style="font-size:15px;color:#4A2F3A">着手前まで承ります。着手後の大幅な変更は、追加料金または別のご依頼として承ります。</div></div><div class="pc" style="padding:22px 26px"><h3 style="margin:0 0 6px;font-size:18px;color:#D6355B">連絡が取れない場合</h3><div style="font-size:15px;color:#4A2F3A">3日間ご連絡が取れない場合は一度お声がけし、さらに3日間ご返信がない場合はキャンセル扱いとなります。お支払い済みの場合は、上記の返金ルールに従います。</div></div><div class="pc" style="padding:22px 26px"><h3 style="margin:0 0 6px;font-size:18px;color:#D6355B">遅れが出た場合</h3><div style="font-size:15px;color:#4A2F3A">ご入金や素材のご提出が遅れた場合は、その分だけ納期が延びます。</div></div><div class="pc" style="padding:22px 26px"><h3 style="margin:0 0 6px;font-size:18px;color:#D6355B">権利・禁止事項</h3><div style="font-size:15px;color:#4A2F3A">著作権の譲渡は一切認めておりません。AI学習への利用や、当工房が確認した第三者の加筆(ライバー様によるサイン入れや名前入れなど)以外の加筆は禁じます。制作途中のデータのお渡し、および商用利用はできません。代理依頼の許可が取り消された場合は、依頼者様都合として扱います。</div></div>
+</div>
+</section>
+
+<section style="max-width:1080px;margin:0 auto;padding:80px 24px 0">
+<h2 class="pill">ご依頼テンプレート</h2>
+<div class="pc" style="margin-top:28px;padding:28px 32px">
+<p style="margin:0 0 12px;font-weight:700;color:#D6355B;font-size:18px">以下の文章をコピペ使用して大丈夫です！</p>
+<p style="margin:0 0 8px">ご相談の際は、次の内容をお知らせください。どんな些細なことでも大丈夫です。</p>
+<div style="margin:12px 0 0;background:#FFF8D6;border:2px dashed #FF6B8B;border-radius:14px;padding:22px 26px;white-space:pre-wrap;user-select:all;font-size:15px;line-height:1.9">■お名前(活動名)
+⇒
+
+■依頼物と個数をご記入ください(IRIAMヘッダー、アイコンリング、など！)
+⇒
+
+■作品の雰囲気はどのようなものがいい！などこだわりを詳細に教えていただければ幸いです！
+⇒
+
+■希望納期はございますか？
+★特に希望がない場合は2～3週間の納品を目安でご案内をさせていただきます。
+★短納期は追加オプションにて承ります。
+⇒
+
+■希望の予算(もしあればで大丈夫です！)
+⇒
+
+■ご依頼に関する諸注意として、ご依頼者様にはHP内のキャンセルポリシーなどを記した文章を一読していただいております。内容の確認は大丈夫でしょうか？
+⇒
+
+■実績公開についての可否
+★実績公開については、依頼者様のご都合のいい日以降に当アカウントで実施させていただいております。
+★実績公開の範囲はXへのお仕事報告としての掲載、(一部作品は)HPへのポートフォリオとしての掲載となります。
+★実績公開拒否の場合は、＋2000円を頂戴いたします
+⇒はい/いいえ
+
+■ご依頼に関する質問や気になること
+★どんな些細なものでも大丈夫です！もしあればお気軽にご記入くださいませ！
+⇒</div>
+<p style="margin:12px 0 0;font-size:14px;color:#5A3A47">枠をクリック(タップ)すると、全体が選択されます。コピーしてXのDMに貼り付けてください。</p>
+</div>
+</section>
+
+<section style="max-width:1080px;margin:0 auto;padding:80px 24px 96px">
+<div style="background:#D6355B;color:#fff;border:3px solid #3A1F2B;border-radius:24px;box-shadow:8px 8px 0 #FFC93C;padding:52px 40px">
+<h2 style="margin:0 0 12px;font-size:32px;font-weight:700">ご依頼・ご相談はXのDMより承ります！</h2>
+<p style="margin:0 0 28px;font-size:16px">まずは作りたいものを、気軽にお知らせください！</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+<div style="background:#fff;color:#3A1F2B;border-radius:14px;padding:20px 24px">
+<div style="font-size:13px;color:#5A3A47">XのDM</div>
+<a href="https://x.com/Otomarukoubou" style="font-size:17px;font-weight:700;color:#B01E45">x.com/Otomarukoubou</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="border-top:3px solid #FF6B8B;background:#fff">
+<div style="max-width:1080px;margin:0 auto;padding:24px;font-size:13px;color:#5A3A47">&copy; ◎ｵﾄﾏﾙ◎工房</div>
+</footer>
+
+</div>
+<script>
+(function () {
+var loader = document.getElementById('loader');
+var fill = document.getElementById('ld-fill');
+var pct = document.getElementById('ld-pct');
+var begin = Date.now(), done = 0, finished = false;
+function setPct(p) { fill.style.width = p + '%'; pct.textContent = p + '%'; }
+function finish() {
+if (finished) return;
+finished = true;
+var wait = Math.max(0, 900 - (Date.now() - begin));
+setTimeout(function () {
+setPct(100);
+loader.style.opacity = '0';
+loader.style.pointerEvents = 'none';
+setTimeout(function () { loader.style.display = 'none'; }, 600);
+}, wait);
+}
+var imgs = Array.prototype.filter.call(document.images, function (i) { return i.loading !== 'lazy'; });
+var total = imgs.length + 1;
+function step() { done += 1; setPct(Math.min(100, Math.round(done / total * 100))); if (done >= total) finish(); }
+imgs.forEach(function (img) {
+if (img.complete && img.naturalWidth > 0) { step(); } else { img.addEventListener('load', step); img.addEventListener('error', step); }
+});
+var fonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+fonts.then(step);
+setTimeout(finish, 12000);
+})();
+</script>
+</body>
+</html>

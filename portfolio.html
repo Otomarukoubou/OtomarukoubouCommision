@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ポートフォリオ | ◎ｵﾄﾏﾙ◎工房</title>
+<meta name="description" content="◎ｵﾄﾏﾙ◎工房のこれまでの制作実績です。">
+<link rel="icon" href="images/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&amp;display=swap">
+<style>
+
+body{margin:0}
+.pc{background:#fff;border:3px solid #FF6B8B;border-radius:22px;box-shadow:6px 6px 0 #FFC2D1;transition:transform .2s}
+.pc:hover{transform:translate(-2px,-3px)}
+.pill{display:inline-block;margin:0;background:#D6355B;color:#fff;padding:4px 24px 6px;border-radius:999px;font-size:28px;font-weight:700;transform:rotate(-1.5deg);box-shadow:4px 4px 0 #FFC93C}
+@keyframes mini-bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes twinkle{0%,100%{transform:scale(.7) rotate(0);opacity:.7}50%{transform:scale(1.15) rotate(20deg);opacity:1}}
+.logo-mini{animation:mini-bounce 2.4s ease-in-out infinite}
+.tw{animation:twinkle 2.6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.logo-mini,.tw,.pc{animation:none;transition:none}}
+
+.ld-ttl{display:flex;align-items:center;gap:2px;font-size:46px;font-weight:700;color:#D6355B;text-shadow:3px 3px 0 #FFC93C}
+.ld-ch{display:inline-block;animation:ld-hop 1s ease-in-out infinite}
+.ld-ch:nth-child(2){animation-delay:.1s}.ld-ch:nth-child(3){animation-delay:.2s}.ld-ch:nth-child(4){animation-delay:.3s}.ld-ch:nth-child(5){animation-delay:.4s}.ld-ch:nth-child(6){animation-delay:.5s}.ld-ch:nth-child(7){animation-delay:.6s}.ld-ch:nth-child(8){animation-delay:.7s}.ld-ch:nth-child(9){animation-delay:.8s}.ld-ch:nth-child(10){animation-delay:.9s}
+@keyframes ld-hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes ld-stripe{to{background-position:40px 0}}
+.ld-bar{width:420px;max-width:76vw;height:34px;border:4px solid #3A1F2B;border-radius:999px;background:#fff;overflow:hidden;box-shadow:6px 6px 0 #FFC2D1}
+.ld-fill{height:100%;border-radius:999px;background-color:#FF6B8B;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.45) 0 14px,transparent 14px 28px);background-size:40px 40px;animation:ld-stripe .8s linear infinite;transition:width .3s ease}
+@media (prefers-reduced-motion: reduce){.ld-ch,.ld-fill{animation:none}}
+
+</style>
+<noscript><style>#loader{display:none !important}</style></noscript>
+</head>
+<body>
+<div id="loader" style="position:fixed;top:0;left:0;right:0;bottom:0;z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity .5s ease;background-color:#FFF0F3;background-image:linear-gradient(45deg,#FFE0E8 25%,transparent 25%,transparent 75%,#FFE0E8 75%),linear-gradient(45deg,#FFE0E8 25%,transparent 25%,transparent 75%,#FFE0E8 75%);background-size:56px 56px;background-position:0 0,28px 28px;font-family:'Zen Maru Gothic',sans-serif">
+<div style="display:flex;flex-direction:column;align-items:center;gap:22px">
+<div class="ld-ttl"><svg class="tw" viewBox="0 0 40 40" aria-hidden="true" style="width:30px;height:30px"><path d="M20 1 L25 15 L39 20 L25 25 L20 39 L15 25 L1 20 L15 15 Z" fill="#FFC93C" stroke="#7A2E3E" stroke-width="2" stroke-linejoin="round"></path></svg><span class="ld-ch">L</span><span class="ld-ch">o</span><span class="ld-ch">a</span><span class="ld-ch">d</span><span class="ld-ch">i</span><span class="ld-ch">n</span><span class="ld-ch">g</span><span class="ld-ch">.</span><span class="ld-ch">.</span><span class="ld-ch">.</span><svg class="tw" viewBox="0 0 40 40" aria-hidden="true" style="width:30px;height:30px"><path d="M20 1 L25 15 L39 20 L25 25 L20 39 L15 25 L1 20 L15 15 Z" fill="#FFC93C" stroke="#7A2E3E" stroke-width="2" stroke-linejoin="round"></path></svg></div>
+<div class="ld-bar"><div id="ld-fill" class="ld-fill" style="width:0%"></div></div>
+<div id="ld-pct" style="font-size:20px;font-weight:700;color:#3A1F2B">0%</div>
+</div>
+</div>
+<div style="font-family:'Zen Maru Gothic',sans-serif;color:#3A1F2B;line-height:1.8;position:relative;min-height:100vh;background-color:#FFF0F3;background-image:linear-gradient(45deg,#FFE0E8 25%,transparent 25%,transparent 75%,#FFE0E8 75%),linear-gradient(45deg,#FFE0E8 25%,transparent 25%,transparent 75%,#FFE0E8 75%);background-size:56px 56px;background-position:0 0,28px 28px">
+
+
+<div style="height:14px;background:repeating-linear-gradient(90deg,#FF6B8B 0 60px,#fff 60px 120px)"></div>
+<header style="background:#fff;border-bottom:3px solid #FF6B8B">
+<div style="max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+<div style="display:flex;align-items:center;gap:12px">
+<img class="logo-mini" src="images/logo.png" alt="◎ｵﾄﾏﾙ◎工房" style="height:48px;width:auto">
+<div style="font-size:19px;font-weight:700">◎ｵﾄﾏﾙ◎工房</div>
+</div>
+<a href="index.html" style="display:inline-block;background:#fff;color:#3A1F2B;border:3px solid #3A1F2B;border-radius:999px;padding:4px 20px 6px;font-size:15px;font-weight:700;text-decoration:none;box-shadow:3px 3px 0 #FFC93C">トップへ戻る</a>
+</div>
+</header>
+<section style="position:relative;overflow:hidden">
+<svg class="tw" viewBox="0 0 40 40" aria-hidden="true" style="position:absolute;width:30px;height:30px;right:10%;top:40px"><path d="M20 1 L25 15 L39 20 L25 25 L20 39 L15 25 L1 20 L15 15 Z" fill="#FFC93C" stroke="#7A2E3E" stroke-width="2" stroke-linejoin="round"></path></svg>
+<svg class="tw" viewBox="0 0 40 40" aria-hidden="true" style="position:absolute;width:30px;height:30px;left:8%;top:70px"><path d="M20 1 L25 15 L39 20 L25 25 L20 39 L15 25 L1 20 L15 15 Z" fill="#FFC93C" stroke="#7A2E3E" stroke-width="2" stroke-linejoin="round"></path></svg>
+<div style="max-width:1080px;margin:0 auto;padding:64px 24px 24px">
+<h1 class="pill" style="font-size:36px">ポートフォリオ</h1>
+<p style="margin:24px 0 0;max-width:560px;color:#4A2F3A">これまでにご依頼いただいた作品です。新しい順に並べています。</p>
+</div>
+</section>
+<section style="max-width:1080px;margin:0 auto;padding:24px 24px 0">
+<div style="display:flex;flex-direction:column;gap:32px">
+<div class="pc" style="padding:14px"><img src="images/p24.jpg" alt="ご依頼いただいた作品のまとめ" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p23.jpg" alt="自主制作品" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p22.jpg" alt="自主制作品" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p21.jpg" alt="自主制作品" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p20.jpg" alt="自主制作品" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p19.jpg" alt="自主制作品" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p18.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p17.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p16.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px;max-width:640px;margin:0 auto;width:100%;box-sizing:border-box"><img src="images/p15.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p14.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p13.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p12.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p11.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p10.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p09.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p08.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p07.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p06.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p05.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p04.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p03.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p02.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+<div class="pc" style="padding:14px"><img src="images/p01.jpg" alt="ご依頼いただいた作品のまとめ" loading="lazy" style="width:100%;height:auto;display:block;border-radius:10px"></div>
+</div>
+</section>
+<section style="max-width:1080px;margin:0 auto;padding:72px 24px 96px">
+<div style="background:#D6355B;color:#fff;border:3px solid #3A1F2B;border-radius:24px;box-shadow:8px 8px 0 #FFC93C;padding:44px 40px">
+<h2 style="margin:0 0 12px;font-size:28px;font-weight:700">ご依頼・ご相談はXのDMより承ります！</h2>
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+<a href="https://x.com/Otomarukoubou" style="display:inline-block;background:#fff;color:#B01E45;border-radius:14px;padding:12px 24px;font-size:17px;font-weight:700;text-decoration:none">x.com/Otomarukoubou</a>
+<a href="index.html" style="color:#fff;font-weight:700">料金表・依頼の流れを見る</a>
+</div>
+</div>
+</section>
+</div>
+<script>
+(function () {
+var loader = document.getElementById('loader');
+var fill = document.getElementById('ld-fill');
+var pct = document.getElementById('ld-pct');
+var begin = Date.now(), done = 0, finished = false;
+function setPct(p) { fill.style.width = p + '%'; pct.textContent = p + '%'; }
+function finish() {
+if (finished) return;
+finished = true;
+var wait = Math.max(0, 900 - (Date.now() - begin));
+setTimeout(function () {
+setPct(100);
+loader.style.opacity = '0';
+loader.style.pointerEvents = 'none';
+setTimeout(function () { loader.style.display = 'none'; }, 600);
+}, wait);
+}
+var imgs = Array.prototype.filter.call(document.images, function (i) { return i.loading !== 'lazy'; });
+var total = imgs.length + 1;
+function step() { done += 1; setPct(Math.min(100, Math.round(done / total * 100))); if (done >= total) finish(); }
+imgs.forEach(function (img) {
+if (img.complete && img.naturalWidth > 0) { step(); } else { img.addEventListener('load', step); img.addEventListener('error', step); }
+});
+var fonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+fonts.then(step);
+setTimeout(finish, 12000);
+})();
+</script>
+</body>
+</html>
